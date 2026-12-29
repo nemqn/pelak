@@ -8,8 +8,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 export default {
   // ── Who you are ──
-  name: "PELAK", //           big title, browser tab, share preview
-  shortName: "Pelak", //          name under the icon when installed on a phone
+  name: "NEMAN", //           big title, browser tab, share preview
+  shortName: "neman", //          name under the icon when installed on a phone
   tagline: {
     fa: "اینجا همه‌ی لینک‌ها، ویدیوها و پروژه‌های من یک‌جا جمع شده",
     en: "All my links, videos and projects in one place"
@@ -30,9 +30,9 @@ export default {
   // The four big tiles. "telegram", "YouTube"... are only samples: put your own, or "" to hide one.
   // Members / subscribers / stars are fetched automatically.
   social: {
-    telegram: "telegram", //      public channel username
+    telegram: "nemqz", //      public channel username
     youtube: "YouTube", //        channel handle
-    instagram: "instagram",
+    instagram: "nemqi",
     github: "github",
     featuredRepo: "docs" //       one of your GitHub repositories to show as a card, "" to hide it
   },
